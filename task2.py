@@ -4,3 +4,4 @@ deposit_account = {"client_id": "C1025","balance": 5000.0,"currency": "UAH",
 
 suma_vidsotkiv=deposit_account["balance"]*deposit_account["interest_rate"]
 deposit_account["balance"]=deposit_account["balance"]+suma_vidsotkiv
+deposit_account["last_update_type"]="interest accrual"
