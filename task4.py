@@ -4,7 +4,9 @@ employees = [
     {"name": "Наталія", "department": "Marketing", "salary": 28000},
     {"name": "Олег", "department": "HR", "salary": 22000},
     {"name": "Андрій", "department": "IT", "salary": 48000},
-    {"name": "Марія", "department": "IT", "salary": 52000}
+    {"name": "Марія", "department": "IT", "salary": 52000},
+    {"name": "Давід", "department": "Marketing", "salary": 22015}
+
 ]
 
 def get_department_stats(employee_list , target_dept: str):
