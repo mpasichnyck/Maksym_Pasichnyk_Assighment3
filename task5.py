@@ -4,7 +4,9 @@ sales_data = [
     {"product": "Навушники", "category": "Електроніка", "quantity": 2, "price": 2500},
     {"product": "Чайник", "category": "Побутова техніка", "quantity": 1, "price": 1200},
     {"product": "Книга 'Алгоритми'", "category": "Книги", "quantity": 1, "price": 900},
-    {"product": "Ноутбук", "category": "Електроніка", "quantity": 1, "price": 32000}
+    {"product": "Ноутбук", "category": "Електроніка", "quantity": 1, "price": 32000},
+    {"product": "Худі", "category": "Одяг", "quantity": 12, "price": 1819},
+    {"product": "Джинси", "category": "Одяг", "quantity": 6, "price": 2215 }
 ]
 category_report={}
 total_revenue=0
